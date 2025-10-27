@@ -1,7 +1,7 @@
 #include <Novice.h>
 #include <cmath> 
 
-const char kWindowTitle[] = "LE2D_20_サトウ_ユイ_MT4_01_01";
+const char kWindowTitle[] = "LE2D_20_サトウ_ユイ";
 
 
 struct Vector3 {
@@ -9,6 +9,7 @@ struct Vector3 {
     float y;
     float z;
 };
+
 
 
 struct Matrix4x4 {
